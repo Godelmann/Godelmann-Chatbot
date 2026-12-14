@@ -3,6 +3,12 @@
 **Stand:** 14.12.2026 · Verfahren: node-weiter Skill **`/XODER-dependency-update --here`**
 · Policy/Historie: [`DEPENDENCIES.md`](DEPENDENCIES.md)
 
+> **Auslieferung (Befund 14.12.2026):** `platform-control/scripts/deploy-godelmann.sh` baute bis 14.12.2026
+> ohne `npm ci`, also mit den Paketen, die in der Deploy-Kopie auf control lagen (hier Stand 01.08.2026).
+> Lockfile-Updates kamen deshalb in keinem Test- oder Live-Build an. Seit `dd74ac7` prueft das Skript die
+> Pruefsumme des Lockfiles und fuehrt sonst `npm ci` aus. Erster Build mit den gesperrten Fassungen:
+> Teststufe 14.12.2026 abends. **Live traegt die Updates erst nach dem naechsten Live-Deploy.**
+
 ## Steckbrief (bestimmt, welche Spuren ein Dependency-Lauf faehrt)
 
 | Feld | Wert | Folge |
