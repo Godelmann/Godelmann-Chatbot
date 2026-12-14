@@ -1,5 +1,6 @@
 # Godelmann-Chatbot — BACKLOG
 
+> **Stand: 14.12.2026 — 0.0.29 test + PROD, neu gebaut mit den gesperrten Paketfassungen** (Sicherheitsupdate `a8b26b6`, `npm audit` 15 → 0; Vollsicherung `/opt/godelmann-chatbot/backups/20261214-173932`; Go Dietmar „vollautonom"). Bündel 101.574 Byte, auf godelmann.de und der Vorschau im Browser ohne Fehler geprüft. **Berichtigung:** 0.0.29 war entgegen der Zeile darunter schon vor dem 14.12. live (Live-Datei vom 06.10.2026 enthielt `api/qs/event`, gemessen 14.12.2026). Bis 14.12. baute `deploy-godelmann.sh` ohne `npm ci` (Pakete vom 01.08.2026).
 > Stand: 2026-10-06 (Paket-Version **0.0.29 — nur im Repo, NICHT ausgerollt**: QS-Ereignisse an `POST /api/qs/event`, s. Release 0.0.29; ausgerollt bleibt **0.0.28 test + PROD** seit 02.10. 11:26 Uhr mit Vollsicherung, Go Dietmar — Postleitzahl im Freitext, Zwischenstatus, Drawer-Hoehe 100dvh, Overlay `dim`; Server spass `5b874a7` test + PROD: keine Preise, Ablehnungstext, lokalisierte Quellen; prod `CHATBOT_RATE_MAX=60`, `EVAL_READ_TOKEN` gesetzt, Origin-Gate auch auf chatbot.godelmann.net; Livegang www.godelmann.de durch Salient: von uns freigegeben 02.10.)
 
 ## Release 0.0.29 (2026-10-06) — QS-Ereignisse an `POST /api/qs/event` (nur Code, nicht ausgerollt)
